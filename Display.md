@@ -3,13 +3,17 @@
 ### 7 segment aka custom
 * There's a lot on Alibaba (all supposed to be customized), while off the shelf ones are more expensive (but available at regular brokers like Mouser).
 
-Tech. [Daves video 1](https://www.youtube.com/watch?v=mo4_5vG8bbU)
+Tech. [Daves video 1](https://www.youtube.com/watch?v=mo4_5vG8bbU), [Microchip app note AN658](https://www.microchip.com/en-us/application-notes/an658)
 * COG (chip on glass), COB (chip ion board?), COP (chip on plastic)
 * Metal pins vs. flex cable (FPC).
-* Driver
-* Reflective, **Transflective**, Transmissive.
+* Driver (built in / external)
+* Static / dynamic
+* Reflective, **Transflective**, Transmissive. (AN658 says Transflective & positive for sun & night)
+* **Positive** / negative
 * Voltage (**3V3**)
 * Backlight
+* **Passive** / active
+  * TN, STN (better contrast), FSTN (better still), Double STN (even better).
 
 
 ### Graphic LCD
