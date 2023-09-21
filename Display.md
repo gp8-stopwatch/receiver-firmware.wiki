@@ -2,8 +2,15 @@
 ## LCDs
 ### 7 segment aka custom
 * There's a lot on Alibaba (all supposed to be customized), while off the shelf ones are more expensive (but available at regular brokers like Mouser).
+* COG (chip on glass), COB (chip ion board?), COP (chip on plastic)
+* Metal pins vs. flex cable (FPC).
+* Driver
+* Reflective, **Transflective**, Transmissive.
+* Voltage (**3V3**)
+* Backlight
 
-### COG
+
+### Graphic LCD
 COGs are genraly more expensive than 7 segment (comparing on the same site eg. on Alibaba) but give much more flexibility.
 * https://www.mouser.pl/ProductDetail/Displaytech/64128MX-FC-BW-3?qs=zkctU4NzKYdhbOs2IIoRDA%3D%3D
 * https://kamami.pl/en/cog-displays/179272-lcd-ag-c128064a-fiw-kw-e6.html 
