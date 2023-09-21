@@ -2,6 +2,8 @@
 ## LCDs
 ### 7 segment aka custom
 * There's a lot on Alibaba (all supposed to be customized), while off the shelf ones are more expensive (but available at regular brokers like Mouser).
+
+Tech. [Daves video 1](https://www.youtube.com/watch?v=mo4_5vG8bbU)
 * COG (chip on glass), COB (chip ion board?), COP (chip on plastic)
 * Metal pins vs. flex cable (FPC).
 * Driver
