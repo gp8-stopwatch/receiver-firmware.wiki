@@ -4,16 +4,17 @@
 * There's a lot on Alibaba (all supposed to be customized), while off the shelf ones are more expensive (but available at regular brokers like Mouser).
 
 Tech. [Daves video 1](https://www.youtube.com/watch?v=mo4_5vG8bbU), [Microchip app note AN658](https://www.microchip.com/en-us/application-notes/an658)
-* COG (chip on glass), COB (chip ion board?), COP (chip on plastic)
-* Metal pins vs. flex cable (FPC).
-* Driver (built in / external)
-* Static / dynamic
+* **Metal pins** (cheapest [see this](https://youtu.be/ZYvxgl-9tNM?list=PLvOlSehNtuHvmK-VGcZ33ZuATmcNB8tvH&t=208)) / flex cable (FPC) / elastometric (zebra strip).
+* Static (direct drive - only 1 common layer, waveform has 2 levels 0 & Vdd. **Best contrast over temp. range**) / multiplexed (lower number of pins, 3-4 common layers. 1/3, 1/4).
 * Reflective, **Transflective**, Transmissive. (AN658 says Transflective & positive for sun & night)
 * **Positive** / negative
 * Voltage (**3V3**)
 * Backlight
 * **Passive** / active
   * TN, STN (better contrast), FSTN (better still), Double STN (even better).
+* Driver (built in / external)
+  * With driver: COG (chip on glass. cost x2.5, tooling x6 (EEVBlog video 10044)), COB (chip ion board?), COP (chip on plastic), Tab flex (chip on flex cost x1.5, tooling x1.3)
+  * 
 
 
 ### Graphic LCD
