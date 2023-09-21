@@ -18,7 +18,7 @@
 The best estimate by far comes from [here](https://youtu.be/ZYvxgl-9tNM?list=PLvOlSehNtuHvmK-VGcZ33ZuATmcNB8tvH&t=208) but still, it was for a 1000 units.
 
 
-### Graphic LCD
+## Graphic LCD
 COGs are genraly more expensive than 7 segment (comparing on the same site eg. on Alibaba) but give much more flexibility.
 * https://www.mouser.pl/ProductDetail/Displaytech/64128MX-FC-BW-3?qs=zkctU4NzKYdhbOs2IIoRDA%3D%3D
 * https://kamami.pl/en/cog-displays/179272-lcd-ag-c128064a-fiw-kw-e6.html 
@@ -27,4 +27,5 @@ COGs are genraly more expensive than 7 segment (comparing on the same site eg. o
 * [TSG12864K1](https://www.tslcd.com/fstn-128x64-cog-lcd_p30.html)
 * Generally speaking there's a lot of stuff like [this](https://www.aliexpress.com/item/4000405795974.html) on Aliexpress, but they are very hard to find.
 
-## LEDs
+## 7 segment LEDs
+Cheap off the shelf option, but problems in sunlight. Especially when lower end LEDs are used. The "premium" ones (like the [original one](https://pl.farnell.com/kingbright/sa56-11surkwa/display-led-0-56-red-anode/dp/2314245) are very expensive (7.06 PLN net for 10).
