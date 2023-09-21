@@ -15,7 +15,7 @@
   * With driver: COG (chip on glass. cost x2.5, tooling x6 (EEVBlog video 10044)), COB (chip ion board?), COP (chip on plastic), Tab flex (chip on flex cost x1.5, tooling x1.3)
 
 ### Costs
-The best estimate by far comes from [here](https://youtu.be/ZYvxgl-9tNM?list=PLvOlSehNtuHvmK-VGcZ33ZuATmcNB8tvH&t=208).
+The best estimate by far comes from [here](https://youtu.be/ZYvxgl-9tNM?list=PLvOlSehNtuHvmK-VGcZ33ZuATmcNB8tvH&t=208) but still, it was for a 1000 units.
 
 
 ### Graphic LCD
