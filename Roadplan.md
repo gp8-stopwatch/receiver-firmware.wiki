@@ -25,7 +25,7 @@
   * SW : refactor to use Zephyr.
     * Implement software shutdown - I could get rid of the hardware switch and possibly one LDO? Because there're two!
 * Micro receiver
-  * Current [STM32F042F6Px](https://pl.farnell.com/stmicroelectronics/stm32f042f6p6tr/mcu-32bit-48mhz-tssop-20/dp/3365486?st=stm32f042f6) 10.95 (PLN wo VAT for 10). In the new design I would have to replace it with the FPGA + ADC + op-amp and possibly some MCU as well.
+  * Current [STM32F042F6Px](https://pl.farnell.com/stmicroelectronics/stm32f042f6p6tr/mcu-32bit-48mhz-tssop-20/dp/3365486?st=stm32f042f6) 10.95 (PLN wo VAT for 10). In the new design I would have to replace it with the ~~FPGA~~ + ADC + op-amp and possibly some MCU as well.
 * Write acompanying desktop program
 * Make a webpage that shows the biggest strengths [Like Saleae](https://www.saleae.com/?gclid=CjwKCAjwgZCoBhBnEiwAz35RwnLTkcXd-RaQ38T5L-sqaYmEpH9DLgWYPCAepSx84PwYjjNR90XPJRoCkWkQAvD_BwE) - photos first. My documentation : https://doc.iwasz.com/docs/gp8-stopwatch/
 * Protocol
@@ -36,10 +36,13 @@
   * Smaller case for regular RC? Is that possible? Maybe same same size as TX (90% not possible).
 * Go crowd-supply
 * Unit test the trigger algorithm as this is the most difficult piece. Each layer (carrier detection / noise filtering / trigger decission) has to have their tests that can be populated with real data.
-  * Make special logging receiver with SD card slot which would acquire this data (not sure if thats possible).
-
+  * Make special logging receiver with ~~SD card slot~~ which would acquire this data, compress it and store in the FLASH IC (max 16MB) (not sure if thats possible).
 
 # Marketing
+## Features (in order of impact IMHO)
+* PC application (implies USB connection).
+* 1ms accuracy
+
 ## Target audience
 Both regular people who excercise a sport, and big competition organizers like our Polish Gymkhana cup who already use them.
 
