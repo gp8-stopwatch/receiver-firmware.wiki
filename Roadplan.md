@@ -38,11 +38,4 @@
 * Unit test the trigger algorithm as this is the most difficult piece. Each layer (carrier detection / noise filtering / trigger decission) has to have their tests that can be populated with real data.
   * Make special logging receiver with ~~SD card slot~~ which would acquire this data, compress it and store in the FLASH IC (max 16MB) (not sure if thats possible).
 
-# Marketing
-## Features (in order of impact IMHO)
-* PC application (implies USB connection).
-* 1ms accuracy
-
-## Target audience
-Both regular people who excercise a sport, and big competition organizers like our Polish Gymkhana cup who already use them.
 
