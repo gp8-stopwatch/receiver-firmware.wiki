@@ -27,7 +27,7 @@
 * Micro receiver
   * Current [STM32F042F6Px](https://pl.farnell.com/stmicroelectronics/stm32f042f6p6tr/mcu-32bit-48mhz-tssop-20/dp/3365486?st=stm32f042f6) 10.95 (PLN wo VAT for 10). In the new design I would have to replace it with the ~~FPGA~~ + ADC + op-amp and possibly some MCU as well.
 * Write acompanying desktop program
-* Make a webpage that shows the biggest strengths [Like Saleae](https://www.saleae.com/?gclid=CjwKCAjwgZCoBhBnEiwAz35RwnLTkcXd-RaQ38T5L-sqaYmEpH9DLgWYPCAepSx84PwYjjNR90XPJRoCkWkQAvD_BwE) - photos first. My documentation : https://doc.iwasz.com/docs/gp8-stopwatch/
+* Make a webpage that shows the biggest strengths [Like Saleae](https://www.saleae.com/?gclid=CjwKCAjwgZCoBhBnEiwAz35RwnLTkcXd-RaQ38T5L-sqaYmEpH9DLgWYPCAepSx84PwYjjNR90XPJRoCkWkQAvD_BwE), or [like joulescope](https://www.joulescope.com/) - photos first. My documentation : https://doc.iwasz.com/docs/gp8-stopwatch/
 * Protocol
   * Allready allows extensions. So lets keep that.
 * Possible extensions
