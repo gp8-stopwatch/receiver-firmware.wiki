@@ -1,4 +1,4 @@
-# 2023 few h brain storming findings
+# 2023 few h brain storming ideas
 * Regular receiver
   * stm32F072CB costs 23.65 (PLN wo VAT for 10)
   * We could refactor to:
@@ -37,5 +37,6 @@
 * Go crowd-supply
 * Unit test the trigger algorithm as this is the most difficult piece. Each layer (carrier detection / noise filtering / trigger decission) has to have their tests that can be populated with real data.
   * Make special logging receiver with ~~SD card slot~~ which would acquire this data, compress it and store in the FLASH IC (max 16MB) (not sure if thats possible).
-
+* Soft button in TX -> eliminate 2 switches -> make PCB & case 1.5 times narrower (shorter print time).
+* Stickers on the top
 
