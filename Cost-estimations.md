@@ -3,6 +3,7 @@ Tooling (one off costs)
 * LCD : ~$250
 
 Additional costs
+* Customs
 * Shipping
   * PCBs / PCBAs
   * Additional components (not assembled).
