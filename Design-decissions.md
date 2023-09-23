@@ -30,7 +30,7 @@
   * SW : refactor to use Zephyr.
     * Implement software shutdown - I could get rid of the hardware switch and possibly one LDO? Because there're two!
 ### PCF8563 RTC
-RTC is needed because I'm going to cut the power off of MCU (high current in sleep modes) which would reset its internal RTC. Besides, [quick search shows](https://raspberrypi.stackexchange.com/questions/138346/how-to-give-the-on-chip-rtc-a-power-backup-in-raspberry-pi-pico) that RP's RTC can't be battery backup-ed. PCF8563 driver is available in Zephyr, lastly I'm using [Chinese clone that costs ~$0.3](https://www.lcsc.com/product-detail/Real-time-Clocks-RTC_IDCHIP-PCF8563_C5795601.html)
+RTC is needed for timestamping the results stored in FLASH. External RTC because I'm going to cut the power off of MCU (high current in sleep modes) which would reset its internal RTC. Besides, [quick search shows](https://raspberrypi.stackexchange.com/questions/138346/how-to-give-the-on-chip-rtc-a-power-backup-in-raspberry-pi-pico) that RP's RTC can't be battery backup-ed. PCF8563 driver is available in Zephyr, lastly I'm using [Chinese clone that costs ~$0.3](https://www.lcsc.com/product-detail/Real-time-Clocks-RTC_IDCHIP-PCF8563_C5795601.html)
 
 ## Micro receiver
   * 1 ms accuracy only. ~56kHz carrier.
