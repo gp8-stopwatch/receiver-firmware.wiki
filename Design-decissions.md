@@ -3,7 +3,8 @@
 1. 1 ms accuracy (receiver)
 
 # 2023 few h brain storming ideas
-* Regular receiver
+## Main module
+### General
   * stm32F072CB costs 23.65 (PLN wo VAT for 10)
   * We could refactor to:
     * MCU: [RP2040CT](https://pl.farnell.com/raspberry-pi/rp2040ct/mcu-32bit-133mhz-qfn-56/dp/3766082?st=rp2040) 4.11 (PLN wo VAT for 10). **Advantages**: cheap, [LCSC available](https://www.lcsc.com/product-detail/Microcontroller-Units-MCUs-MPUs-SOCs_Raspberry-Pi-RP2040_C2040.html), **2 cores**. Disadvantages: terrible power efficiency when shut down ([more than 180µA](https://forums.raspberrypi.com/viewtopic.php?t=316458)).
@@ -28,7 +29,10 @@
     * Ideally split the design so the display portion could be easier to replace. Maybe some module?
   * SW : refactor to use Zephyr.
     * Implement software shutdown - I could get rid of the hardware switch and possibly one LDO? Because there're two!
-* Micro receiver
+### PCF8563 RTC
+RTC is needed because I'm going to cut the power off of MCU (high current in sleep modes) which would reset its internal RTC. Besides, [quick search shows](https://raspberrypi.stackexchange.com/questions/138346/how-to-give-the-on-chip-rtc-a-power-backup-in-raspberry-pi-pico) that RP's RTC can't be battery backup-ed. PCF8563 driver is available in Zephyr, lastly I'm using [Chinese clone that costs ~$0.3](https://www.lcsc.com/product-detail/Real-time-Clocks-RTC_IDCHIP-PCF8563_C5795601.html)
+
+## Micro receiver
   * 1 ms accuracy only. ~56kHz carrier.
   * Current [STM32F042F6Px](https://pl.farnell.com/stmicroelectronics/stm32f042f6p6tr/mcu-32bit-48mhz-tssop-20/dp/3365486?st=stm32f042f6) 10.95 (PLN wo VAT for 10). In the new design I would have to replace it with the ~~FPGA~~ + ADC + op-amp and possibly some MCU as well.
 * Write acompanying desktop program
