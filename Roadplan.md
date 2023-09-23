@@ -2,7 +2,7 @@
 * Regular receiver
   * stm32F072CB costs 23.65 (PLN wo VAT for 10)
   * We could refactor to:
-    * MCU: [RP2040CT](https://pl.farnell.com/raspberry-pi/rp2040ct/mcu-32bit-133mhz-qfn-56/dp/3766082?st=rp2040) 4.11 (PLN wo VAT for 10). **Advantages**: cheap, [LCSC available](https://www.lcsc.com/product-detail/Microcontroller-Units-MCUs-MPUs-SOCs_Raspberry-Pi-RP2040_C2040.html), **2 cores**.
+    * MCU: [RP2040CT](https://pl.farnell.com/raspberry-pi/rp2040ct/mcu-32bit-133mhz-qfn-56/dp/3766082?st=rp2040) 4.11 (PLN wo VAT for 10). **Advantages**: cheap, [LCSC available](https://www.lcsc.com/product-detail/Microcontroller-Units-MCUs-MPUs-SOCs_Raspberry-Pi-RP2040_C2040.html), **2 cores**. Disadvantages: terrible power efficiency when shut down ([more than 180µA](https://forums.raspberrypi.com/viewtopic.php?t=316458)).
     * ~~FPGA [ICE40UL1K](https://pl.farnell.com/lattice-semiconductor/ice40ul1k-swg16itr/fpga-1mhz-wlcsp-16/dp/3864483?st=fpga) 8.58 (PLN wo VAT for 10).~~ Get
     * ADC [NCD98011](https://pl.farnell.com/on-semiconductor/ncd98011xmxtag/adc-sar-12bit-2msps-x2qfn-8/dp/3463949?st=adc) 5.10 (PLN wo VAT for 10). max 2 MSps, SPI output up to 32MHz. [LCSC 0, but at least in catalog](https://www.lcsc.com/product-detail/Analog-To-Digital-Converters-ADCs_onsemi-NCD98011XMXTAG_C895633.html).
     * Additionaly op-amp for IR receiver LED.
