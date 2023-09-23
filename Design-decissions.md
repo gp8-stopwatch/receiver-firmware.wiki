@@ -1,3 +1,7 @@
+# Goals (in order of importance)
+1. Low cost
+1. 1 ms accuracy (receiver)
+
 # 2023 few h brain storming ideas
 * Regular receiver
   * stm32F072CB costs 23.65 (PLN wo VAT for 10)
